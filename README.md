@@ -17,7 +17,7 @@ VideoRecompress Studio also works without an agent: open it from the Start menu 
 
 ## Price and trial
 
-- $79, a one-time purchase. No subscription needed. Prices: https://www.contenta-software.com/videorecompress/buy.php
+- $79 to buy once, or subscribe. Prices: https://www.contenta-software.com/videorecompress/buy.php
 - The free trial has no end date: the first 10 files per PC are unrestricted, later ones are watermarked and cut at 10 minutes. `videorecompress status` shows how many free files are left; a batch spends one per file. Nothing stops working; a licence removes the limits.
 - After buying, the licence key arrives by email. Enter it in VideoRecompress Studio's Register page, or run
   `videorecompress register <email> <key>` in a terminal. The key does not need to go through the chat.
